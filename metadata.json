@@ -1,0 +1,6 @@
+{
+  "name": "Aroma Cafe",
+  "description": "Premium, modern 3D-style single-page website for Aroma Cafe of Jobner, Rajasthan, featuring its beautiful green arched facade, elegant interior cake display, and responsive glassmorphism aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
